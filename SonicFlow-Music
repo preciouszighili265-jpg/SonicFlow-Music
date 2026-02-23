@@ -1,0 +1,15 @@
+# SonicFlow Music - Setup Guide
+
+## Prerequisites
+
+- Flutter SDK 3.0+ installed
+- Android Studio or Xcode for device emulation
+- Git installed
+
+## Initial Setup
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/preciouszighili265-jpg/SonicFlow-Music.git
+cd SonicFlow-Music
